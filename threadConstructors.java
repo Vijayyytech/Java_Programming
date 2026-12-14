@@ -1,6 +1,6 @@
-class mythread extends Threads{
+class mythread extends Thread{
     public mythread(String msg){
-        Super(msg);
+        super(msg);
     }
 }
 

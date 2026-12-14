@@ -9,6 +9,7 @@ public class patternPrinting {
                 System.out.print("*");
             }
             System.out.println();
+            sc.close();
         }
     }
 }

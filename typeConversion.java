@@ -28,6 +28,7 @@ public class typeConversion {
             System.out.print(val + " ");
         }
         System.out.print(" ");
+        sc.close();
 
     }
 }

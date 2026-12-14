@@ -1,4 +1,3 @@
-import java.util.Scanner;
 
 class cellPhone{
     public void Calling(){

@@ -43,6 +43,6 @@ public class OOPFundamentals {
         int totalMarks = s1.marks + bonusMarks;
 
         System.out.println(totalMarks);
-
+        sc.close();
     }
 }
